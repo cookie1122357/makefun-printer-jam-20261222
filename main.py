@@ -1,8 +1,7 @@
 import os
 
-# v2: concrete page number + 5 p.m. deadline raise the stakes over v1;
-# punchline (paperweight) sits in the back half, first person throughout.
-LINE = "I jammed on page 47 because my toner was low and your 5 p.m. 'urgent' deadline needed a paperweight."
+# v1 draft: hungry-printer gag, first person; simpler and less specific.
+LINE = "I only jammed because I was hungry, and your report looked like the only snack in the office."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
