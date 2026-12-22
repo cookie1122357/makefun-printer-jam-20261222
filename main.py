@@ -1,6 +1,7 @@
 import os
 
-LINE = "I jammed because my toner was low and I needed a break from your urgent documents."
+# v2: concrete page number + 5 p.m. deadline, punchline (paperweight) in back half.
+LINE = "I jammed on page 47 because my toner was low and your 5 p.m. 'urgent' deadline needed a paperweight."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
